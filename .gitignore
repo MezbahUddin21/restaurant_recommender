@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Byte-compiled / cached Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints (if any)
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Streamlit local config
+.streamlit/
